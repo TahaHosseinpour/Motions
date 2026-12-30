@@ -1,0 +1,119 @@
+{
+  "title": "زندگی مدرن به زبان ساده (دموی استایل پیلبان)",
+  "style": "pilban",
+  "format": "portrait",
+  "font": "dast-nevis",
+  "theme": "default",
+  "beats": [
+    {
+      "scene": "cover",
+      "seconds": 2.4,
+      "props": {
+        "id": "cover-cavemen",
+        "title": "هوش مصنوعی",
+        "subtitle": "به زبان ساده",
+        "subtitleAt": 0.9,
+        "motion": "zoom-out"
+      }
+    },
+    {
+      "scene": "white-stage",
+      "seconds": 2.6,
+      "caption": "غارنشین ما با *تکنولوژی* بزرگ شده",
+      "props": {
+        "id": "caveman-tech",
+        "label": "غارنشین با گوشی و لپ‌تاپ سنگی و قهوه",
+        "motion": "zoom-in",
+        "zoom": 0.07
+      }
+    },
+    {
+      "scene": "split-top",
+      "seconds": 2.5,
+      "caption": "اول فقط سنگ می‌تراشید",
+      "props": {
+        "topId": "stone-age-scene",
+        "topLabel": "محیط غار و سنگ‌تراشی",
+        "bottomId": "caveman-nerd",
+        "bottomLabel": "غارنشین عینکی با لوح‌های سنگی"
+      }
+    },
+    {
+      "scene": "chapter",
+      "seconds": 2.0,
+      "props": {
+        "title": "اما همه‌چیز\nیک‌شبه عوض شد"
+      }
+    },
+    {
+      "scene": "bar-chart",
+      "seconds": 3.0,
+      "caption": "سرعت پیشرفتش عجیب بود",
+      "props": {
+        "bars": [
+          { "label": "لوح سنگی", "value": 10, "display": "۱۰ کلمه", "at": 0 },
+          { "label": "کاغذ و قلم", "value": 100, "display": "۱۰۰ کلمه", "at": 0.35 },
+          { "label": "کامپیوتر", "value": 300, "display": "۳۰۰ کلمه", "at": 0.7 },
+          { "label": "هوش مصنوعی", "value": 2000, "display": "۲ میلیون", "at": 1.05 }
+        ]
+      }
+    },
+    {
+      "scene": "collage",
+      "seconds": 3.8,
+      "captions": [
+        { "at": 0, "text": "کدنویسی" },
+        { "at": 0.6, "text": "طراحی" },
+        { "at": 1.2, "text": "ترجمه" },
+        { "at": 1.8, "text": "ویدیوسازی" }
+      ],
+      "props": {
+        "items": [
+          { "id": "tile-1", "label": "کدنویسی", "at": 0 },
+          { "id": "tile-2", "label": "طراحی", "at": 0.35 },
+          { "id": "tile-3", "label": "ترجمه", "at": 0.7 },
+          { "id": "tile-4", "label": "ویدیوسازی", "at": 1.05 },
+          { "id": "tile-5", "label": "تحلیل داده", "at": 1.4 },
+          { "id": "tile-6", "label": "ساخت موزیک", "at": 1.75 }
+        ],
+        "overlayText": "تقریباً هر کاری بخواهی\nمی‌توانی انجام بدهی",
+        "overlayAt": 2.3
+      }
+    },
+    {
+      "scene": "sticker-pop",
+      "seconds": 2.6,
+      "caption": "رئیس قبیله اما خیلی بدقول است",
+      "props": {
+        "logoText": "AI★",
+        "logoColor": "#F5B800",
+        "stickerId": "caveman-boss",
+        "stickerLabel": "غارنشین ریشو با گردنبند طلا (استیکر حاشیه‌سفید)",
+        "stickerAt": 0.9
+      }
+    },
+    {
+      "scene": "price-cards",
+      "seconds": 3.4,
+      "caption": "ولی هزینه‌اش کم نیست!",
+      "props": {
+        "cards": [
+          { "title": "اشتراک ماهانه", "price": "۲,۰۰۰,۰۰۰ تومان", "badge": "پایه", "at": 0 },
+          { "title": "نسخه حرفه‌ای", "price": "۱۸,۰۰۰,۰۰۰ تومان", "badge": "ویژه", "at": 0.9 },
+          { "title": "بسته اینترنت و سرور اختصاصی", "price": "۱۲,۵۰۰,۰۰۰ تومان", "at": 1.8 }
+        ]
+      }
+    },
+    {
+      "scene": "outro",
+      "seconds": 3.0,
+      "props": {
+        "id": "caveman-mascot",
+        "title": "بیدار باد غارنشین!",
+        "subtitle": "بیچاره بقیه...",
+        "subtitleAt": 1.2,
+        "brand": "CAVEMAN PILBAN"
+      }
+    }
+  ]
+}

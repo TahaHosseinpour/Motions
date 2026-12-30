@@ -81,15 +81,22 @@ if (cmd === "prompts") {
   console.log(`✓ ${list.length} prompt(s) → ${join(assetsDir, "PROMPTS.md")}\n✓ reference sheet → ${join(assetsDir, refName)}`);
 }
 
+const isColorStyle = cfg.colorMode === "color";
+
 // ── nobg / check (+ refresh PLAN.md) ─────────────────────────────────────
 if (cmd === "nobg" || cmd === "check" || cmd === "prompts") {
-  const cleaned = cleanProjectAssets(assetsDir, { force: cmd === "nobg" });
-  for (const c of cleaned) {
-    if (!c.skipped) console.log(`✓ nobg + white ink (${c.mode}) → ${c.file}`);
+  if (!isColorStyle) {
+    const cleaned = cleanProjectAssets(assetsDir, { force: cmd === "nobg" });
+    for (const c of cleaned) {
+      if (!c.skipped) console.log(`✓ nobg + white ink (${c.mode}) → ${c.file}`);
+    }
   }
-  const rows = manifest.assets.map((a) => ({ a, ok: existsSync(fileFor(a)) }));
+  const rows = manifest.assets.map((a) => {
+    const ok = existsSync(fileFor(a)) || (isColorStyle && [".png", ".jpg", ".jpeg", ".webp"].some((ext) => existsSync(join(assetsDir, `${a.id}${ext}`))));
+    return { a, ok };
+  });
   if (cmd === "check" || cmd === "nobg") {
-    for (const { a, ok } of rows) console.log(`${ok ? "✓" : "✗"} ${a.id.padEnd(20)} beat ${a.beat ?? "-"}  ${ok ? "(transparent + white ink)" : "(missing)"}`);
+    for (const { a, ok } of rows) console.log(`${ok ? "✓" : "✗"} ${a.id.padEnd(20)} beat ${a.beat ?? "-"}  ${ok ? (isColorStyle ? "(full-color ready)" : "(transparent + white ink)") : "(missing)"}`);
   }
   const planPath = join(dir, "PLAN.md");
   if (existsSync(planPath)) {
@@ -144,7 +151,7 @@ if (cmd === "generate") {
       continue;
     }
     writeFileSync(fileFor(a), Buffer.from(b64, "base64"));
-    cleanAssetPng(fileFor(a), { force: true });
-    console.log(`✓ ${a.id} → ${fileFor(a)} (transparent + white ink)`);
+    if (!isColorStyle) cleanAssetPng(fileFor(a), { force: true });
+    console.log(`✓ ${a.id} → ${fileFor(a)} (${isColorStyle ? "full-color" : "transparent + white ink"})`);
   }
 }

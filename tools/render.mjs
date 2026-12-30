@@ -50,11 +50,17 @@ const suffix = [
   overrides.bgm ? "bgm" : null,
 ].filter(Boolean).map((x) => `-${x}`).join("");
 
-// Ensure any generated images in outputs/<project>/assets/<id>.png have transparent background + white strokes.
+// Ensure monochrome ink styles strip background + normalize strokes; full-color styles keep assets untouched.
 const assetsDir = join(dir, "assets");
-cleanProjectAssets(assetsDir);
+const styleCfgPath = join(root, "styles", story.style, "assets.config.json");
+const styleCfg = existsSync(styleCfgPath) ? JSON.parse(readFileSync(styleCfgPath, "utf8")) : {};
+const isColorStyle = styleCfg.colorMode === "color";
+if (!isColorStyle) cleanProjectAssets(assetsDir);
+const assetExtRe = isColorStyle ? /\.(png|jpe?g|webp)$/i : /\.png$/i;
 story.availableAssets = existsSync(assetsDir)
-  ? readdirSync(assetsDir).filter((f) => f.endsWith(".png") && !f.startsWith("_")).map((f) => f.slice(0, -4))
+  ? readdirSync(assetsDir)
+      .filter((f) => assetExtRe.test(f) && !f.startsWith("_"))
+      .map((f) => f.replace(assetExtRe, ""))
   : [];
 const propsPath = join(tmpdir(), `motions-props-${project}.json`);
 writeFileSync(propsPath, JSON.stringify(story), "utf8");

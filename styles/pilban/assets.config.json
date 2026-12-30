@@ -1,0 +1,15 @@
+{
+  "reference": "reference/character-sheet.jpg",
+  "colorMode": "color",
+  "referenceNote": "Always attach this caveman character sheet to EVERY image generation so all characters keep the exact 3D felt/clay stop-motion look.",
+  "stylePrompt": "3D stop-motion clay and needle-felted wool character illustration in EXACTLY the same style, proportions, facial features (long curved teardrop nose, big round white eyes with tiny pupils, small single buck tooth, messy hair), and warm soft studio lighting as the attached reference character sheet. Clean tactile textures, friendly comedic expression. For cutout/white-stage scenes: isolated on a PURE WHITE (#FFFFFF) background with soft grounded contact shadow only, generous empty margin around the subject, NO text, NO letters, NO numbers, NO watermarks.",
+  "fullBleedPrompt": "3D stop-motion clay and needle-felted wool illustration in EXACTLY the same character style as the attached reference sheet, placed inside a rich cinematic illustrated environment with warm dramatic lighting, vertical 9:16 framing, NO text, NO letters, NO watermarks.",
+  "defaultSize": "1024x1024",
+  "format": "png",
+  "notes": [
+    "colorMode is 'color': tools/render.mjs and tools/assets.mjs preserve full-color assets without monochrome ink conversion.",
+    "For white-stage / split-top / memory-blend scenes, keep the background PURE white (#FFFFFF) or transparent PNG so it blends seamlessly onto the white canvas.",
+    "For full-bleed / cover / chapter scenes, generate 9:16 (1024x1536) full-scene artwork with NO text inside the image.",
+    "All Persian captions and numbers are rendered by Remotion using DastNevis + IRANYekanX."
+  ]
+}

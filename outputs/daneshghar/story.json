@@ -1,0 +1,329 @@
+{
+  "title": "دانشغار مجازی",
+  "style": "pilban",
+  "format": "portrait",
+  "font": "dast-nevis",
+  "theme": "default",
+  "audio": "voice.m4a",
+  "beats": [
+    {
+      "scene": "cover",
+      "seconds": 2.5,
+      "props": {
+        "id": "cover-daneshghar",
+        "title": "دانشغار مجازی",
+        "subtitle": "به دلیل آلودگی هوا",
+        "subtitleAt": 0.7,
+        "motion": "zoom-out"
+      }
+    },
+    {
+      "scene": "white-stage",
+      "seconds": 2.8,
+      "caption": "قارسام از مجازی شدن دانشغار\n*استقبال* می‌کند",
+      "props": {
+        "id": "gharsam-happy",
+        "label": "قارسام خوشحال با لپ‌تاپ سنگی و قهوه",
+        "motion": "zoom-in",
+        "zoom": 0.07,
+        "pop": true
+      }
+    },
+    {
+      "scene": "split-top",
+      "seconds": 4.3,
+      "captions": [
+        { "at": 0, "text": "کلاس مجازی مزایای زیادی دارد" },
+        { "at": 1.6, "text": "هزینهٔ *اسنپ ماموت* حذف می‌شود" }
+      ],
+      "props": {
+        "topId": "snapp-mammoth",
+        "topLabel": "ترافیک اسنپ ماموت در هوای آلوده",
+        "bottomId": "gharsam-chilling",
+        "bottomLabel": "قارسام ریلکس با قهوه",
+        "ratio": 0.36
+      }
+    },
+    {
+      "scene": "white-stage",
+      "seconds": 4.05,
+      "caption": "با همان *لباس‌خواب*\nدر مسیر کسب علم قدم برمی‌دارد",
+      "props": {
+        "id": "gharsam-pajamas",
+        "label": "قارسام با لباس‌خواب پلنگی و لپ‌تاپ سنگی",
+        "motion": "float",
+        "size": 880
+      }
+    },
+    {
+      "scene": "white-stage",
+      "seconds": 2.35,
+      "caption": "قارسام در کلاس مجازی\n*بازدهی بالایی* دارد",
+      "props": {
+        "id": "gharsam-chilling",
+        "label": "قارسام مغرور و ریلکس",
+        "motion": "zoom-in",
+        "zoom": 0.09,
+        "pop": true
+      }
+    },
+    {
+      "scene": "collage",
+      "seconds": 5.8,
+      "captions": [
+        { "at": 0, "text": "موهایش را اصلاح کرده" },
+        { "at": 1.4, "text": "صبحانه خورده" },
+        { "at": 2.3, "text": "خرید کرده" },
+        { "at": 3.2, "text": "دو استوری گذاشته" },
+        { "at": 4.4, "text": "و *خوابیده* است!" }
+      ],
+      "props": {
+        "items": [
+          { "id": "tile-haircut", "label": "اصلاح مو", "at": 0 },
+          { "id": "tile-breakfast", "label": "صبحانه", "at": 1.3 },
+          { "id": "tile-shopping", "label": "خرید", "at": 2.2 },
+          { "id": "tile-story1", "label": "استوری اول", "at": 3.1 },
+          { "id": "tile-story2", "label": "استوری دوم", "at": 3.7 },
+          { "id": "tile-sleeping", "label": "خواب", "at": 4.3 }
+        ]
+      }
+    },
+    {
+      "scene": "full-bleed",
+      "seconds": 2.2,
+      "caption": "اما استاد هنوز در حال\n*حضور و غیاب* است!",
+      "props": {
+        "id": "prof-attendance",
+        "label": "استاد خسته در حال حضور و غیاب",
+        "motion": "dramatic-zoom",
+        "textPos": "top"
+      }
+    },
+    {
+      "scene": "split-top",
+      "seconds": 4.3,
+      "captions": [
+        { "at": 0, "text": "استاد دربارهٔ *اهمیت تمرکز* می‌گوید" },
+        { "at": 2.2, "text": "قارسام مشغول ساخت *ریلز* است!" }
+      ],
+      "props": {
+        "topId": "prof-lecturing",
+        "topLabel": "استاد در حال تدریس جدی",
+        "bottomId": "gharsam-reels",
+        "bottomLabel": "قارسام در حال ضبط ریلز با گوشی سنگی",
+        "ratio": 0.35
+      }
+    },
+    {
+      "scene": "full-bleed",
+      "seconds": 2.75,
+      "caption": "استاد از دانشجویان می‌خواهد\n*دوربین‌ها* را روشن کنند",
+      "props": {
+        "id": "prof-cameras-on",
+        "label": "استاد جدی پشت دوربین",
+        "motion": "zoom-in",
+        "textPos": "top"
+      }
+    },
+    {
+      "scene": "three-stack",
+      "seconds": 5.05,
+      "captions": [
+        { "at": 0, "text": "قارسام موهایش را مرتب می‌کند" },
+        { "at": 1.6, "text": "زاویهٔ دوربین را تنظیم می‌کند" },
+        { "at": 3.2, "text": "و *نور مناسبی* پیدا می‌کند" }
+      ],
+      "props": {
+        "items": [
+          { "id": "prep-hair", "label": "مرتب کردن مو", "at": 0 },
+          { "id": "prep-camera", "label": "تنظیم زاویه دوربین", "at": 1.55 },
+          { "id": "prep-lighting", "label": "تنظیم نور مناسب", "at": 3.1 }
+        ]
+      }
+    },
+    {
+      "scene": "full-bleed",
+      "seconds": 4.9,
+      "captions": [
+        { "at": 0, "text": "پدر قارسام با شلوارک، مسواک و *کف ریش*" },
+        { "at": 2.6, "text": "و یک لنگه دمپایی از پشت سرش رد می‌شود!" }
+      ],
+      "props": {
+        "id": "dad-photobomb",
+        "label": "پدر قارسام با شلوارک و کف ریش پشت وب‌کم",
+        "motion": "zoom-in",
+        "textPos": "top"
+      }
+    },
+    {
+      "scene": "full-bleed",
+      "seconds": 2.85,
+      "caption": "چند لحظه بعد برمی‌گردد بپرسد\n*حوله‌اش* کجاست!",
+      "props": {
+        "id": "dad-towel",
+        "label": "پدر قارسام در حال پرسیدن جای حوله",
+        "motion": "dramatic-zoom",
+        "textPos": "top"
+      }
+    },
+    {
+      "scene": "white-stage",
+      "seconds": 3.65,
+      "caption": "قارسام از این پس با *دوربین خاموش*\nدر کلاس شرکت می‌کند",
+      "props": {
+        "id": "gharsam-cam-off",
+        "label": "قارسام در حال چسب زدن روی وب‌کم",
+        "motion": "zoom-in",
+        "zoom": 0.06
+      }
+    },
+    {
+      "scene": "white-stage",
+      "seconds": 2.5,
+      "caption": "به‌تدریج *خودش* هم\nدر کلاس شرکت نمی‌کند",
+      "props": {
+        "id": "empty-laptop",
+        "label": "لپ‌تاپ سنگی تنها روی میز خالی",
+        "motion": "zoom-out",
+        "zoom": 0.07
+      }
+    },
+    {
+      "scene": "full-bleed",
+      "seconds": 3.0,
+      "caption": "قارسام می‌خوابد و *مادرش*\nبرای او حضور می‌زند",
+      "props": {
+        "id": "mom-attendance",
+        "label": "مادر قارسام پشت لپ‌تاپ در حال حضور زدن",
+        "motion": "zoom-in",
+        "textPos": "top"
+      }
+    },
+    {
+      "scene": "split-top",
+      "seconds": 4.5,
+      "captions": [
+        { "at": 0, "text": "مادر به درس *تاریخ تمدن* علاقه‌مند شده" },
+        { "at": 2.3, "text": "و گاهی از استاد سؤال می‌پرسد" }
+      ],
+      "props": {
+        "topId": "prof-lecturing",
+        "topLabel": "استاد خوشحال پشت دوربین",
+        "bottomId": "mom-asking",
+        "bottomLabel": "مادر قارسام با دفتر سنگی در حال سؤال پرسیدن",
+        "ratio": 0.34
+      }
+    },
+    {
+      "scene": "white-stage",
+      "seconds": 4.5,
+      "captions": [
+        { "at": 0, "text": "به دلیل مشارکت فعال در کلاس" },
+        { "at": 1.9, "text": "به‌عنوان *نمایندهٔ دانشجویان* انتخاب می‌شود!" }
+      ],
+      "props": {
+        "id": "mom-rep",
+        "label": "مادر قارسام با مدال نمایندهٔ دانشجویان",
+        "motion": "zoom-in",
+        "zoom": 0.07,
+        "pop": true
+      }
+    },
+    {
+      "scene": "chapter",
+      "seconds": 2.2,
+      "props": {
+        "title": "به این ترتیب\n۱۴ هفته می‌گذرد..."
+      }
+    },
+    {
+      "scene": "media-card",
+      "seconds": 3.1,
+      "caption": "دانشغار اعلام می‌کند:",
+      "props": {
+        "variant": "news",
+        "source": "اطلاعیهٔ فوری دانشغار",
+        "headline": "امتحانات پایان‌ترم حضوری است!",
+        "body": "حضور کلیهٔ دانشجویان در جلسهٔ امتحان با کارت سنگی الزامی است."
+      }
+    },
+    {
+      "scene": "full-bleed",
+      "seconds": 5.05,
+      "captions": [
+        { "at": 0, "text": "قارسام شب امتحان ۲۰ ساعت فیلم ضبط‌شده را" },
+        { "at": 2.6, "text": "با سرعت *۲ برابر* تماشا می‌کند" }
+      ],
+      "props": {
+        "id": "gharsam-2x-cram",
+        "label": "قارسام چشم‌خون‌افتاده شب امتحان با سرعت ۲x",
+        "motion": "dramatic-zoom",
+        "textPos": "top"
+      }
+    },
+    {
+      "scene": "white-stage",
+      "seconds": 3.45,
+      "captions": [
+        { "at": 0, "text": "مادرش از آشپزخانه می‌گوید:" },
+        { "at": 1.4, "text": "*فصل چهار* رو رد کن، حذف شده!" }
+      ],
+      "props": {
+        "id": "mom-kitchen",
+        "label": "مادر قارسام با ملاقه در آشپزخانه",
+        "motion": "float",
+        "align": "center",
+        "pop": true
+      }
+    },
+    {
+      "scene": "full-bleed",
+      "seconds": 3.3,
+      "caption": "صبح روز امتحان، مادر قارسام\nاو را تا دانشغار همراهی می‌کند",
+      "props": {
+        "id": "exam-morning",
+        "label": "مادر و قارسام جلوی در دانشغار",
+        "motion": "pan-right",
+        "textPos": "top"
+      }
+    },
+    {
+      "scene": "full-bleed",
+      "seconds": 4.4,
+      "captions": [
+        { "at": 0, "text": "استاد با دیدن مادر قارسام خوشحال می‌شود" },
+        { "at": 2.2, "text": "و با او سلام و احوالپرسی می‌کند" }
+      ],
+      "props": {
+        "id": "prof-greets-mom",
+        "label": "استاد در حال احوالپرسی گرم با مادر قارسام",
+        "motion": "zoom-in",
+        "textPos": "top"
+      }
+    },
+    {
+      "scene": "full-bleed",
+      "seconds": 4.0,
+      "caption": "سپس به قارسام نگاه می‌کند و می‌گوید:",
+      "props": {
+        "id": "gharsam-kicked-out",
+        "label": "استاد در حال بیرون کردن قارسام",
+        "motion": "dramatic-zoom",
+        "textPos": "top",
+        "punchline": "همراه دانشجو اجازهٔ ورود ندارد!",
+        "punchlineAt": 1.5
+      }
+    },
+    {
+      "scene": "outro",
+      "seconds": 2.0,
+      "props": {
+        "id": "gharsam-happy",
+        "title": "زنده باد دانشغار!",
+        "subtitle": "کلاس مجازی یا حضوری؟",
+        "subtitleAt": 0.8,
+        "brand": "دانشغار پیلبان"
+      }
+    }
+  ]
+}
